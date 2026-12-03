@@ -1,6 +1,6 @@
 # FoxAPIs templates
 
-Small open-source starter apps wired to [FoxAPIs](https://foxapis.com). Each runs on Next.js, deploys to Vercel, keeps your key on the server and ships an `AGENTS.md` so a coding agent uses FoxAPIs for the job.
+Small open-source starter apps wired to [FoxAPIs](https://foxapis.com?ref=gh-templates). Each runs on Next.js, deploys to Vercel, keeps your key on the server and ships an `AGENTS.md` so a coding agent uses FoxAPIs for the job.
 
 | Starter | What it does | Call |
 |---|---|---|
@@ -9,6 +9,6 @@ Small open-source starter apps wired to [FoxAPIs](https://foxapis.com). Each run
 | [Is this company real?](is-this-company-real) | Type a UK company name and see whether it is on the official register: status, incorporation date, address and who controls it. | `GET /v1/companies/search` |
 | [Supabase edge function](supabase-edge-function) | Calls FoxAPIs from a Supabase function with the key in a secret | `POST /v1/find_email` |
 
-Get a key: https://foxapis.com/trial . Costs: https://foxapis.com/pricing . All calls: https://foxapis.com/openapi.json .
+Get a key: https://foxapis.com/trial?ref=gh-templates . Costs: https://foxapis.com/pricing?ref=gh-templates . All calls: https://foxapis.com/openapi.json .
 
 Status: private until its owner approves making it public.
