@@ -12,3 +12,7 @@ Small open-source starter apps wired to [FoxAPIs](https://foxapis.com?ref=gh-tem
 Get a key: https://foxapis.com/trial?ref=gh-templates . Costs: https://foxapis.com/pricing?ref=gh-templates . All calls: https://foxapis.com/openapi.json .
 
 Status: private until its owner approves making it public.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
