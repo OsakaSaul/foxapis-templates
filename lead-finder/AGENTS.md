@@ -7,6 +7,6 @@ This app does one thing: Find the best email for a named person at a company web
 - The whole API: https://foxapis.com/openapi.json (YAML: https://foxapis.com/openapi.yaml). Short map for agents: https://foxapis.com/llms.txt .
 - What a call costs: https://foxapis.com/pricing . Do not type credit counts or prices into the app or its copy.
 - Empty answer = say so plainly; a call that returns nothing is not charged. Never fill a gap with a guess.
-- Not for credit, employment or housing eligibility decisions.
+- Not for credit or housing eligibility decisions.
 
 Quickstart: `cp .env.example .env.local`, set `FOXAPIS_API_KEY`, `npm install`, `npm run dev`.
